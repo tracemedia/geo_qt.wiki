@@ -20,6 +20,6 @@ The visualisations are generated from a composite of map layers, which means tha
 
 **BasemapLayer**: [Matplotlib Basemap](http://matplotlib.org/basemap/) layer, used for rendering country boundaries on a wide variety of map projections that not handled by the GeoJsonLayer. The Matplotlib paths are extracted and rendered to a PySide image layer.
 
-**Timeline**
+**Timeline**  
 Each of the main base classes are overridden to create animated maps. TimelineMap and TimelineDialog include a date range for the complete dataset, and the date range of the current view. The dialog has controls for setting the current date range, playing the animation, and outputting each frame as an image. 
 TimelineDataLayer displays the map data and can overridden to specify how the features are rendered as a function of the current date range. 
